@@ -26,8 +26,8 @@ Choose the customer and property, then set:
 
 ## Upcoming visits
 
-Upcoming maintenance visits appear in the [daily digest](/products/hvac/settings-and-reminders/#daily-digest), so your office team sees what's coming without opening the app.
+The plan shows when its **next visit** is due. Visits aren't booked on their own: open the plan and choose **schedule visit** to create the job. The plan then moves on to the following due date.
 
 ## Who can manage plans
 
-Everyone except the **Accountant** role.
+Only the **Owner**, **Manager** and **Billing** roles can create or change plans.

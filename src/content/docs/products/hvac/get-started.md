@@ -9,15 +9,15 @@ This takes about fifteen minutes and leaves you with a real customer, a job on t
 
 ## 1. Set your defaults
 
-Open **Organization settings** (owners and office managers can). Set the things you'd otherwise retype on every document:
+Open **Organization settings** (only the owner can). Set the things you'd otherwise retype on every document:
 
-- your **logo** and **brand color**, used on estimates and invoices
+- your **brand color**, used on estimates and invoices
+- your **currency**
 - the **default tax rate**
 - **default terms**, printed on documents
 - how many days an estimate stays valid (the **estimate expiry**)
-- the **reorder threshold** for parts
 
-See [Settings and reminders](/products/hvac/settings-and-reminders/) for every option.
+See [Settings](/products/hvac/settings-and-reminders/) for every option.
 
 ## 2. Add your team
 
@@ -31,6 +31,6 @@ Create the customer, add the property where you'll work, and record the equipmen
 
 1. Create an **estimate** for the customer and send it.
 2. When they accept, create a **job** from it and assign a technician.
-3. Check the **Schedule**, do the work, and create the **invoice** from the job.
+3. Check the **calendar**, do the work, and create the **invoice** from the job.
 
 You can also create a job or invoice directly, without an estimate.

@@ -2,7 +2,7 @@
 title: Leads
 description: Track enquiries from first contact to won or lost.
 sidebar:
-  order: 9
+  order: 8
 ---
 
 A lead is a potential customer who hasn't booked yet. Tracking them stops enquiries getting lost.
@@ -11,7 +11,6 @@ A lead is a potential customer who hasn't booked yet. Tracking them stops enquir
 
 - **name** and **company**
 - **phone** and **email**
-- **city**, **state** and **postal code**
 - the **source**, such as a referral or a website form
 - the **service requested**
 - an **estimated value**
@@ -30,8 +29,8 @@ A lead is a potential customer who hasn't booked yet. Tracking them stops enquir
 | **Won** | They became a customer. |
 | **Lost** | They went elsewhere or dropped out. |
 
-Move a lead along as the conversation progresses. When one is won, add them as a [customer](/products/hvac/customers-properties-equipment/).
+Move a lead along as the conversation progresses. When one is won, convert it to a [customer](/products/hvac/customers-properties-equipment/) without retyping. See [Leads and pipeline](/products/erp/leads-and-pipeline/).
 
 ## Who can manage leads
 
-Owners, office managers and dispatchers.
+Everyone on the team.

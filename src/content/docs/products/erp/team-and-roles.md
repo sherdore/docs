@@ -5,17 +5,17 @@ sidebar:
   order: 8
 ---
 
-People join your organization through your SherDore account. See [Your team](/getting-started/team-and-organizations/). Inside ERP, each person has one of three roles.
+People join your organization through your SherDore account. See [Your team](/getting-started/team-and-organizations/). Inside ERP, each person has one of four roles.
 
-| Area | Owner | Manager | Staff |
-|---|:-:|:-:|:-:|
-| Organization settings | ✓ | | |
-| Team | ✓ | ✓ | |
-| Invoices and payments | ✓ | ✓ | |
-| Recurring plans | ✓ | ✓ | |
-| Leads | ✓ | ✓ | ✓ |
-| Estimates | ✓ | ✓ | ✓ |
-| Properties | ✓ | ✓ | ✓ |
+| Area | Owner | Manager | Billing | Staff |
+|---|:-:|:-:|:-:|:-:|
+| Organization settings | ✓ | | | |
+| Team | ✓ | ✓ | | |
+| Change invoices and payments | ✓ | ✓ | ✓ | |
+| Change recurring plans | ✓ | ✓ | ✓ | |
+| Leads and customers | ✓ | ✓ | ✓ | ✓ |
+| Estimates | ✓ | ✓ | ✓ | ✓ |
+| Properties, equipment and jobs | ✓ | ✓ | ✓ | ✓ |
 
 ## How roles start
 

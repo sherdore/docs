@@ -1,6 +1,6 @@
 ---
 title: Invoices and payments
-description: Invoice a completed job, share the invoice, record payments and export your records.
+description: Invoice a completed job, share the invoice and get paid online or record payments by hand.
 sidebar:
   order: 6
 ---
@@ -13,7 +13,7 @@ When the job came from an estimate, the invoice starts with that estimate's line
 
 ## Share it
 
-An invoice starts as a **Draft**. Choosing **send** marks it as **Sent** and makes its customer link work, a page showing the invoice with no login needed. SherDore HVAC doesn't email the link, so send it to the customer yourself.
+An invoice starts as a **Draft**. Choosing **send** marks it as **Sent** and makes its customer link work, a page showing the invoice with no login needed. Copy the link and send it to the customer by email or text.
 
 | Status | Meaning |
 |---|---|
@@ -27,6 +27,10 @@ An invoice starts as a **Draft**. Choosing **send** marks it as **Sent** and mak
 
 A paid invoice can't be voided.
 
+## Take payments online
+
+Connect your own **Stripe** account under [Organization settings](/products/hvac/settings-and-reminders/), and customers can pay from the invoice link. The money goes straight to your Stripe account and the invoice is updated.
+
 ## Record a payment
 
 Record each payment against the invoice with its method:
@@ -39,14 +43,6 @@ Record each payment against the invoice with its method:
 
 Part payments are fine. The invoice shows **Partially paid** until the balance is cleared. You can remove a payment you recorded by mistake.
 
-## Overdue reminders
-
-Each morning, customers with an overdue invoice are emailed a reminder. A customer is reminded about the same invoice again only after your reminder interval, 7 days unless you change it. See [Settings and reminders](/products/hvac/settings-and-reminders/).
-
-## Export
-
-Download your **invoices** and your **payments** as files for your accountant or your books.
-
 ## Who can manage invoices
 
-Owners, office managers and the **Accountant** role. Dispatchers and technicians can't open invoices.
+Only the **Owner**, **Manager** and **Billing** roles can create or change invoices and payments.

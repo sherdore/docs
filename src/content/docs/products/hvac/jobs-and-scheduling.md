@@ -27,18 +27,18 @@ A job moves through four statuses:
 | **Completed** | Work is done. |
 | **Canceled** | The job won't go ahead. |
 
-## Parts used on a job
+## On site
 
-Record the parts used on a job as you go. Each one is deducted from your stock and shows in the part's movement history. See [Parts and stock](/products/hvac/parts-and-stock/).
+Technicians open **My Jobs** in the browser on their phone; there's no app to install. From a job they can add photos, collect the customer's signature on the screen and update the status.
 
 ## Invoice from a job
 
 Once a job is **Completed**, create its invoice straight from the job. See [Invoices and payments](/products/hvac/invoices-and-payments/).
 
-## The schedule
+## The calendar
 
-**Schedule** lists every job that has a scheduled time, in date order, with the customer, property and technician. Filter it by technician to see one person's day. A job with no scheduled time doesn't appear until you give it one.
+The jobs **calendar** shows the week or month, with one color per technician. Jobs with nobody assigned are gray. A job with no scheduled time doesn't appear until you give it one.
 
 ## Technicians
 
-Technicians are the people you assign jobs to. Owners, office managers and dispatchers add and edit them from **Technicians**.
+Technicians are the people you assign jobs to. Add and edit them from **Technicians**.

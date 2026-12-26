@@ -2,34 +2,21 @@
 title: Team and roles
 description: Who can do what in HVAC.
 sidebar:
-  order: 10
+  order: 9
 ---
 
-People join your organization through your SherDore account. See [Your team](/getting-started/team-and-organizations/). Inside HVAC, each person has one of five roles, and the **Team** page lists everyone and lets an owner or office manager change a role.
+People join your organization through your SherDore account. See [Your team](/getting-started/team-and-organizations/). Inside ERP, each person has one of four roles.
 
-## Roles
-
-| Role | Typical person |
-|---|---|
-| **Owner** | The business owner. |
-| **Office manager** | Runs the office day to day. |
-| **Dispatcher** | Books and assigns the work. |
-| **Technician** | Does the work in the field. |
-| **Accountant** | Looks after the books. |
-
-## What each role can do
-
-| Area | Owner | Office manager | Dispatcher | Technician | Accountant |
-|---|:-:|:-:|:-:|:-:|:-:|
-| Team and organization settings | ✓ | ✓ | | | |
-| Technicians | ✓ | ✓ | ✓ | | |
-| Leads | ✓ | ✓ | ✓ | | |
-| Parts and stock | ✓ | ✓ | ✓ | | |
-| Equipment | ✓ | ✓ | ✓ | ✓ | |
-| Estimates | ✓ | ✓ | ✓ | ✓ | |
-| Maintenance plans | ✓ | ✓ | ✓ | ✓ | |
-| Invoices and payments | ✓ | ✓ | | | ✓ |
+| Area | Owner | Manager | Billing | Staff |
+|---|:-:|:-:|:-:|:-:|
+| Organization settings | ✓ | | | |
+| Team | ✓ | ✓ | | |
+| Change invoices and payments | ✓ | ✓ | ✓ | |
+| Change maintenance plans | ✓ | ✓ | ✓ | |
+| Leads and customers | ✓ | ✓ | ✓ | ✓ |
+| Estimates | ✓ | ✓ | ✓ | ✓ |
+| Properties, equipment and jobs | ✓ | ✓ | ✓ | ✓ |
 
 ## How roles start
 
-The first time someone opens HVAC, their account role chooses where they start. You can change it afterwards on the **Team** page.
+The first time someone opens ERP, their account role chooses where they start. An owner can change it afterwards.

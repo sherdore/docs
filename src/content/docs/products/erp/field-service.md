@@ -5,7 +5,7 @@ sidebar:
   order: 7
 ---
 
-The field service module is included with your plan. It covers the work that happens after a lead becomes a customer, and it follows the same flow as [SherDore HVAC](/products/hvac/).
+The field service module is included with your plan. It covers the work that happens after a lead becomes a customer, and the [HVAC guide](/products/hvac/) covers it in detail.
 
 ## Properties, equipment and technicians
 

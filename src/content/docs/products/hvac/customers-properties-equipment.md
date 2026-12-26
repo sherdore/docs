@@ -15,7 +15,7 @@ A customer can have several **properties**, such as a home and a rental. Jobs, e
 
 ## Equipment
 
-Record each unit installed at a property so its history stays with it. Choose the equipment type:
+Record each unit installed at a property: its make, model, serial number, install date and warranty. The units are listed on the property's page. Choose the equipment type:
 
 - Air conditioner, heat pump, mini split
 - Furnace, boiler, water heater
@@ -27,10 +27,6 @@ For heating equipment you can also note the **fuel type**: electric, natural gas
 
 When you create a job you can link it to the equipment being worked on.
 
-## Attachments
-
-You can attach files, such as photos and documents, to records. Open an attachment from the record it belongs to.
-
 ## Who can manage equipment
 
-Everyone except the **Accountant** role can create and edit equipment. See [Team and roles](/products/hvac/team-and-roles/).
+Everyone on the team can add and edit properties and equipment. See [Team and roles](/products/hvac/team-and-roles/).

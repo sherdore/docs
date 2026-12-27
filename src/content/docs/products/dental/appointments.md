@@ -1,13 +1,29 @@
 ---
 title: Appointments
-description: Book appointments, track their status and turn them into invoices.
+description: Book appointments, see them on the calendar and turn them into invoices.
 sidebar:
   order: 3
 ---
 
 ## Book an appointment
 
-Choose the **patient**, give the appointment a **title** and optional **description**, and set when it's **scheduled**. If it follows an accepted estimate, link that estimate to it. Only accepted estimates are offered.
+Choose the **patient** and the **date and time**. These are optional:
+
+- a **treatment** from your [treatments list](/products/dental/treatments/)
+- a **provider**, who can be the owner, a dentist or a hygienist
+- a **title**. Without one, the treatment's name is used.
+- a **duration**. Without one, the treatment's usual duration is used, or 30 minutes.
+- **scheduling notes**. Everyone on your team can see these, so keep medical details in the patient record.
+
+You can't change the patient of an appointment after booking it.
+
+## Book from an estimate
+
+On an **accepted** estimate, choose **Book Appointment**, then pick the time and provider. The customer needs a patient record first. If they don't have one, you're taken to add it. An estimate can have one appointment.
+
+## Calendar
+
+**Calendar** shows the week or month, with one color per provider. Appointments with nobody assigned are gray. You can show a single provider.
 
 ## Status
 
@@ -22,8 +38,14 @@ Moving an appointment out of **Completed** clears its completion time.
 
 ## Invoice from an appointment
 
-Once an appointment is **Completed**, create its invoice from it. If the appointment is linked to an estimate, the invoice starts with that estimate's line items and discount. See [Estimates and invoices](/products/dental/estimates-and-invoices/).
+Once an appointment is **Completed**, choose **Create Invoice**. What the invoice starts with depends on the appointment:
 
-## Recall visits
+- **Booked from an estimate:** that estimate's line items and discount.
+- **Booked from a recall plan with a price:** the plan's price.
+- **Any other appointment with a treatment:** the treatment at its list price.
 
-[Recurring plans](/products/dental/recurring-plans/) can create the next appointment for you when a patient is due.
+See [Estimates and invoices](/products/dental/estimates-and-invoices/).
+
+## Who can manage appointments
+
+Everyone except the **Billing** role can book and change appointments. Billing can see them and create their invoices. Only owners and managers can delete one.

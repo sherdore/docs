@@ -5,29 +5,30 @@ sidebar:
   order: 1
 ---
 
-:::note[Early access]
-SherDore Dental isn't on public sale yet. These pages describe how it works for customers who have been given access.
-:::
+SherDore Dental is practice management software for dental clinics, and it's part of [SherDore ERP](/products/erp/). It keeps patient records, appointments, a treatments price list, estimates, invoices and recall visits in one place.
 
-SherDore Dental is practice management software for dental clinics. It keeps patient records, appointments, treatment plans, estimates, invoices and recall visits in one place.
-
-Open it at [dental.sherdore.com](https://dental.sherdore.com), signed in with your SherDore account.
+Open it at [erp.sherdore.com](https://erp.sherdore.com), signed in with your SherDore account. The dental pages are under **Dental** in the menu.
 
 ## How the work flows
 
 1. A **lead** enquires. See [Leads](/products/dental/leads/).
-2. You create a **patient** record. See [Patients](/products/dental/patients/).
-3. You send an **estimate** for treatment, built from your treatment list. The patient accepts it from a link. See [Estimates and invoices](/products/dental/estimates-and-invoices/).
-4. An accepted estimate becomes an **appointment**. See [Appointments](/products/dental/appointments/).
-5. Once the appointment is completed, it becomes an **invoice**.
-6. A **recurring plan** keeps routine visits, like hygiene check-ups, coming back on schedule. See [Recurring plans](/products/dental/recurring-plans/).
+2. You add a **patient**. See [Patients](/products/dental/patients/).
+3. If they need a price first, you send an **estimate**, which they accept online. See [Estimates and invoices](/products/dental/estimates-and-invoices/).
+4. You book the **appointment**, on its own or from the accepted estimate. See [Appointments](/products/dental/appointments/).
+5. Once the appointment is completed, you create its **invoice**.
+6. A **recall plan** keeps track of when routine visits, like hygiene check-ups, are due. See [Recall plans](/products/dental/recall-plans/).
 
 ## Plans
 
 | Plan | Price |
 |---|---|
-| **Starter** (14-day free trial) | $49/month |
-| **Pro** | $99/month, or $990/year |
+| **Dental Suite** (14-day free trial, no credit card) | $49/month |
+
+The Dental Suite includes everything in ERP Core: leads, customers, estimates, invoices, payments, contracts, forms and reports.
+
+## What it doesn't do
+
+It doesn't submit insurance claims, and it has no tooth charts or X-rays.
 
 ## Next
 

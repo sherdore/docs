@@ -23,8 +23,13 @@ Name, company, phone, email, location, the **source**, the **service requested**
 | **Won** | They became a patient. |
 | **Lost** | They went elsewhere or dropped out. |
 
-When a lead is won, create their [patient](/products/dental/patients/) record.
+## Turn a lead into a patient
+
+1. On the lead, choose **Convert to Customer**.
+2. On the new customer, choose **Add Patient Record**. See [Patients](/products/dental/patients/).
+
+For the lead board and website forms, see [Leads and pipeline](/products/erp/leads-and-pipeline/).
 
 ## Who can manage leads
 
-Owners, office managers, dentists and hygienists.
+Everyone on the team.

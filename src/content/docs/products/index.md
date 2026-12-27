@@ -14,6 +14,7 @@ Each product has a **free trial on its entry plan**, with no card needed. See [F
 | [Backup](/products/backup/) | Off-site backups of your website files and database | $9/month |
 | [Shield](/products/shield/) | Website security monitoring and scoring | $19/month |
 | [HVAC](/products/hvac/) | Field service software for HVAC businesses | $49/month |
+| [Dental](/products/dental/) | Practice management for dental clinics | $49/month |
 | [ERP](/products/erp/) | CRM and operations platform with industry modules | $49/month |
 
 ## Early access
@@ -28,6 +29,5 @@ These products are open to customers we've invited, and aren't on public sale ye
 | [Sites](/products/sites/) | Build and launch a website without code | $19/month |
 | [Compass](/products/compass/) | Competitor analysis for your website | $29/month |
 | [Proxies](/products/proxies/) | Rotating proxy pools through a REST API | $29/month |
-| [Dental](/products/dental/) | Practice management for dental clinics | $49/month |
 
 Prices are monthly and may change. The plan page in your account always shows the current price.

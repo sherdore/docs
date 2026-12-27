@@ -7,6 +7,7 @@ import starlight from '@astrojs/starlight';
 // delete the notice at the top of its index.md.
 const products = [
 	{ label: 'HVAC', slug: 'hvac' },
+	{ label: 'Dental', slug: 'dental' },
 	{ label: 'Uptime', slug: 'uptime' },
 	{ label: 'Verification', slug: 'verification' },
 	{ label: 'Backup', slug: 'backup' },
@@ -15,7 +16,6 @@ const products = [
 ];
 
 const earlyAccess = [
-	{ label: 'Dental', slug: 'dental' },
 	{ label: 'Marketing', slug: 'marketing' },
 	{ label: 'Compass', slug: 'compass' },
 	{ label: 'Proxies', slug: 'proxies' },
@@ -46,7 +46,10 @@ const movedToMarketing = [
 export default defineConfig({
 	site: 'https://docs.sherdore.com',
 	// Outreach and Social became SherDore Marketing in December 2026.
-	redirects: Object.fromEntries(movedToMarketing.map(([from, to]) => [`/products/${from}`, `/products/marketing/${to}`])),
+	redirects: {
+		...Object.fromEntries(movedToMarketing.map(([from, to]) => [`/products/${from}`, `/products/marketing/${to}`])),
+		'/products/dental/recurring-plans': '/products/dental/recall-plans/',
+	},
 	integrations: [
 		starlight({
 			title: 'SherDore Docs',

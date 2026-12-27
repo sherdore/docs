@@ -25,8 +25,10 @@ Record each unit installed at a property: its make, model, serial number, instal
 
 For heating equipment you can also note the **fuel type**: electric, natural gas, propane, oil or dual.
 
+You can also record the refrigerant type, capacity in tons, efficiency rating, filter size, where the unit is on the property and who installed it.
+
 When you create a job you can link it to the equipment being worked on.
 
 ## Who can manage equipment
 
-Everyone on the team can add and edit properties and equipment. See [Team and roles](/products/hvac/team-and-roles/).
+Everyone on the team can add and edit properties and equipment. Only owners and managers can delete them. See [Team and roles](/products/hvac/team-and-roles/).

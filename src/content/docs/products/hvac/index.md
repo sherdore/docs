@@ -22,9 +22,9 @@ Open it at [erp.sherdore.com](https://erp.sherdore.com), signed in with your She
 
 | Plan | Price |
 |---|---|
-| **ERP Starter** (14-day free trial, no credit card) | $49/month |
+| **HVAC Suite** (14-day free trial, no credit card) | $49/month |
 
-HVAC is included in ERP Starter, together with leads, customers, forms and reports.
+The HVAC Suite includes everything in [ERP Core](/products/erp/): leads, customers, estimates, invoices, payments, [contracts](/products/erp/contracts/), [forms](/products/erp/forms/) and reports.
 
 ## Where to start
 

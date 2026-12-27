@@ -1,24 +1,34 @@
 ---
 title: Settings
-description: Your organization's defaults, brand color and online payments.
+description: Your business details, defaults, reminders and online payments.
 sidebar:
   order: 10
 ---
 
-Only the **Owner** can change these, under **Organization settings**.
+Only the **Owner** can change these, under **Business & Payments**.
 
-## Defaults
+## Your details
+
+Your logo, email, phone, address, website, tax ID and **brand color**. They're used on documents and on the pages and emails your customers get.
+
+## New estimates and invoices
 
 | Setting | What it does |
 |---|---|
-| **Default tax rate** | Pre-filled on new estimates and invoices. A percentage from 0 to 100. |
-| **Default terms** | Pre-filled terms printed on documents. |
-| **Estimate expiry** | How many days a new estimate stays valid (1 to 365). |
-| **Currency** | The currency for your estimates and invoices. |
+| **Currency** | The currency new documents start with. |
+| **Default tax rate** | Filled in on new estimates and invoices. |
+| **Invoices due after** | How many days a customer has to pay. |
+| **Estimates valid for** | How many days a new estimate stays open. |
+| **Default terms** | Printed on new estimates and invoices. |
+| **How to pay you** | Shown on every invoice that isn't paid yet. |
 
-## Branding
+## Overdue reminders
 
-Choose a **brand color** (a hex value such as `#4f46e5`) for your estimates and invoices.
+Remind customers by email about invoices past their due date, on the days you choose.
+
+## Contracts
+
+Your time zone, and reminders for people who haven't signed yet. See [Contracts and proposals](/products/erp/contracts/).
 
 ## Online payments
 

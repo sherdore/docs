@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-A lead is a possible customer who hasn't bought yet. Leads can be entered by hand, or arrive automatically from a [lead capture form](/products/erp/lead-capture-forms/).
+A lead is a possible customer who hasn't bought yet. Leads can be entered by hand, or arrive automatically from a [form](/products/erp/forms/).
 
 ## The board
 
@@ -25,7 +25,7 @@ There is also a list view with search.
 
 ## Convert a lead to a customer
 
-Choose **convert** on a lead to create a customer from its name, email and phone. The lead is marked **Won** and linked to the new customer. A lead can only be converted once. After converting, add a property for the customer to continue with field service work.
+Choose **Convert to Customer** on a lead to create a customer from its name, email and phone. The lead is marked **Won** and linked to the new customer. A lead can only be converted once.
 
 ## Automate follow-up
 
@@ -37,4 +37,4 @@ Group leads with tags and record extra information in your own fields. See [Cust
 
 ## Estimates board
 
-Estimates have a board too. Find it under **Estimates**, and see [Field service](/products/erp/field-service/).
+Estimates have a board too. See [Estimates and invoices](/products/erp/estimates-and-invoices/).

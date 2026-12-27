@@ -9,19 +9,19 @@ This takes about fifteen minutes and leaves you with a real customer, a job on t
 
 ## 1. Set your defaults
 
-Open **Organization settings** (only the owner can). Set the things you'd otherwise retype on every document:
+Open **Business & Payments** (only the owner can). Set the things you'd otherwise retype on every document:
 
-- your **brand color**, used on estimates and invoices
+- your **logo** and **brand color**, used on estimates and invoices
 - your **currency**
 - the **default tax rate**
 - **default terms**, printed on documents
-- how many days an estimate stays valid (the **estimate expiry**)
+- how many days an estimate stays valid
 
 See [Settings](/products/hvac/settings-and-reminders/) for every option.
 
 ## 2. Add your team
 
-Invite people from **Team** and give each a role. See [Team and roles](/products/hvac/team-and-roles/). Then add the people who go out on jobs as **technicians**, so you can assign work to them.
+Invite people from your [SherDore account](/getting-started/team-and-organizations/). Once they have opened ERP, give each a role on the **Team** page. See [Team and roles](/products/hvac/team-and-roles/). Then add the people who go out on jobs as **technicians**, so you can assign work to them.
 
 ## 3. Add a customer, property and equipment
 

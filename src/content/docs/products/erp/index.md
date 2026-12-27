@@ -1,33 +1,38 @@
 ---
 title: ERP
-description: A CRM and operations platform with industry modules, starting with field service.
+description: Leads, customers, estimates, invoices, contracts and forms in one place, with suites for HVAC and dental.
 sidebar:
   order: 1
 ---
 
-SherDore ERP is a shared operations platform. At its core is a **CRM** for leads, customers, automated follow-up and reporting. On top of that sit **industry modules**, and your plan decides which ones your organization can use. Today the module is **field service** (properties, equipment, technicians, estimates, jobs, invoices and recurring service).
+SherDore ERP runs the everyday work of a small business: enquiries, customers, estimates, invoices, contracts and forms. It works for any kind of business. Two **suites** add tools for one industry: HVAC and dental.
 
 Open it at [erp.sherdore.com](https://erp.sherdore.com), signed in with your SherDore account.
 
-## What's in the core
+## What's in ERP Core
 
 - [Leads and pipeline](/products/erp/leads-and-pipeline/): a board to move enquiries from new to won.
-- [Customers, tags and custom fields](/products/erp/customers-and-custom-fields/).
-- [Email sequences](/products/erp/email-sequences/): automatic follow-up emails.
-- [Lead capture forms](/products/erp/lead-capture-forms/): forms you share or embed to collect leads.
-- [Reports](/products/erp/reports/): twelve reports, which can be emailed on a schedule.
+- [Customers, tags and custom fields](/products/erp/customers-and-custom-fields/), with import and export.
+- [Estimates and invoices](/products/erp/estimates-and-invoices/): send them by email, get them accepted online and take payments.
+- [Contracts and proposals](/products/erp/contracts/): write from templates and get them signed online.
+- [Forms](/products/erp/forms/): your own questions, by link or on your website.
+- [Email sequences](/products/erp/email-sequences/): automatic follow-up emails to leads.
+- [Reports](/products/erp/reports/), which can be emailed on a schedule.
 
-## Modules
+## Industry suites
 
-- [Field service](/products/erp/field-service/): property management, jobs, estimates, invoices and recurring plans.
+- [HVAC](/products/hvac/): properties, equipment, technicians, jobs and maintenance plans.
+- [Dental](/products/dental/): patient records, appointments, treatments and recall plans.
 
 ## Plans
 
 | Plan | Price | Includes |
 |---|---|---|
-| **Starter** (14-day free trial) | $49/month | The CRM core and the field service module |
+| **ERP Core** | $29/month | Everything listed under ERP Core above |
+| **HVAC Suite** | $49/month | ERP Core and the HVAC tools |
+| **Dental Suite** | $49/month | ERP Core and the dental tools |
 
-More modules and plans will be added as they launch.
+Each has a 14-day free trial, with no credit card needed.
 
 ## Team
 

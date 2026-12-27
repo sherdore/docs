@@ -1,44 +1,25 @@
 ---
 title: Estimates
-description: Build an estimate, share it with the customer, and turn it into a job once they accept.
+description: Build an estimate, send it to the customer, and turn it into a job once they accept.
 sidebar:
   order: 5
 ---
 
 ## Build an estimate
 
-An estimate is a list of line items for a customer. Each line has a type:
+Choose the customer and the **property** the work is for, then add line items. Your default tax rate, terms and expiry period (from [settings](/products/hvac/settings-and-reminders/)) are filled in for you.
 
-- **Labor**
-- **Material**
-- **Service**
+## Send it
 
-Your default tax rate, terms and expiry period (from [settings](/products/hvac/settings-and-reminders/)) are filled in for you. You can download any estimate as a **PDF**.
+Choose **Email to Customer**. The customer gets a private link, which opens without a login. They accept or decline and type their name. To share the link yourself, choose **Mark as Sent** and copy it.
 
-## Share it
-
-An estimate starts as a **Draft**, which the customer can't see. Choosing **send** marks it as **Sent** and makes its customer link work. The link opens a page showing the estimate with no login needed.
-
-Copy the link and send it to the customer by email or text. The status then tracks what happens:
-
-| Status | Meaning |
-|---|---|
-| **Draft** | Not sent yet. The customer can't open it. |
-| **Sent** | The link is live. |
-| **Viewed** | The customer opened it. |
-| **Accepted** | The customer accepted it. |
-| **Rejected** | The customer declined it. |
-| **Expired** | It passed its expiry date without an answer. |
-
-## The customer's side
-
-On the estimate page the customer chooses **accept** or **reject** and types their name as a signature. We record the name and the time. Once they've answered, the answer can't be changed, and an expired estimate can't be accepted.
+[Estimates and invoices](/products/erp/estimates-and-invoices/) explains discounts, optional items, saved items and what each status means.
 
 ## Turn it into a job
 
-From an **accepted** estimate, create a job. The job takes the customer, the property and the title from the estimate, and is linked back to it. You then add the technician and the schedule. See [Jobs and scheduling](/products/hvac/jobs-and-scheduling/).
+On an **accepted** estimate, choose **Convert to Job**. The job takes the customer, the property and the title from the estimate, and is linked back to it. You then choose the technician and the time. See [Jobs and scheduling](/products/hvac/jobs-and-scheduling/).
 
-Only an accepted estimate can become a job.
+If the estimate has no property yet, you're asked to choose one first.
 
 ## Who can manage estimates
 

@@ -2,21 +2,25 @@
 title: Team and roles
 description: Who can do what in ERP.
 sidebar:
-  order: 8
+  order: 9
 ---
 
-People join your organization through your SherDore account. See [Your team](/getting-started/team-and-organizations/). Inside ERP, each person has one of four roles.
+People join your organization through your SherDore account. See [Your team](/getting-started/team-and-organizations/). They appear on the **Team** page after they first open ERP.
 
 | Area | Owner | Manager | Billing | Staff |
 |---|:-:|:-:|:-:|:-:|
-| Organization settings | ✓ | | | |
-| Team | ✓ | ✓ | | |
-| Change invoices and payments | ✓ | ✓ | ✓ | |
-| Change recurring plans | ✓ | ✓ | ✓ | |
+| Business & Payments, integrations | ✓ | | | |
+| Team, forms, email sequences, import and export | ✓ | ✓ | | |
+| Contract templates and text blocks | ✓ | ✓ | | |
+| Reports | ✓ | ✓ | | |
+| Delete records | ✓ | ✓ | | |
+| Change invoices, payments and saved items | ✓ | ✓ | ✓ | |
+| View invoices | ✓ | ✓ | ✓ | ✓ |
 | Leads and customers | ✓ | ✓ | ✓ | ✓ |
-| Estimates | ✓ | ✓ | ✓ | ✓ |
-| Properties, equipment and jobs | ✓ | ✓ | ✓ | ✓ |
+| Estimates, proposals and contracts | ✓ | ✓ | ✓ | ✓ |
+
+The suites add to this. See [HVAC roles](/products/hvac/team-and-roles/) and [Dental roles](/products/dental/team-and-roles/).
 
 ## How roles start
 
-The first time someone opens ERP, their account role chooses where they start. An owner can change it afterwards.
+The first time someone opens ERP, their account role chooses where they start. An owner or manager can change it afterwards on the **Team** page. The **Owner** role comes from your SherDore account.

@@ -49,6 +49,8 @@ export default defineConfig({
 	redirects: {
 		...Object.fromEntries(movedToMarketing.map(([from, to]) => [`/products/${from}`, `/products/marketing/${to}`])),
 		'/products/dental/recurring-plans': '/products/dental/recall-plans/',
+		'/products/erp/lead-capture-forms': '/products/erp/forms/',
+		'/products/erp/field-service': '/products/hvac/',
 	},
 	integrations: [
 		starlight({

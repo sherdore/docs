@@ -27,3 +27,11 @@ Choose the field's type:
 | **Select** | One choice from a list you define. |
 
 Manage fields from **Custom fields**.
+
+## Import and export
+
+Under **Import / Export** you can download your customers or leads as a CSV file, or bring in a list from one. The file needs a **name** column in its first row, and can have up to 5,000 rows.
+
+Rows with no name, or with an email address you already have, are skipped.
+
+Tags, custom fields, import and export are for owners and managers.

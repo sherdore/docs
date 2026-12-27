@@ -15,7 +15,7 @@ Each product has a **free trial on its entry plan**, with no card needed. See [F
 | [Shield](/products/shield/) | Website security monitoring and scoring | $19/month |
 | [HVAC](/products/hvac/) | Field service software for HVAC businesses | $49/month |
 | [Dental](/products/dental/) | Practice management for dental clinics | $49/month |
-| [ERP](/products/erp/) | CRM and operations platform with industry modules | $49/month |
+| [ERP](/products/erp/) | Leads, customers, estimates, invoices, contracts and forms for any business | $29/month |
 
 ## Early access
 

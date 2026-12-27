@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-Outreach doesn't send from its own servers. It sends through accounts **you** own, so your messages come from your own domain and number and the costs stay with your providers.
+SherDore Marketing doesn't send from its own servers. It sends through accounts **you** own, so your messages come from your own domain and number and the costs stay with your providers.
 
 Open **Connections** to set up each channel.
 
@@ -25,4 +25,4 @@ Secret values you enter, such as passwords and tokens, are stored encrypted and 
 
 ## Prospecting connections
 
-Searching for new contacts uses your own **Hunter** or **Apollo** account, connected separately under **B2B connections**. See [Find prospects](/products/outreach/prospecting/).
+Searching for new contacts uses your own **Hunter** or **Apollo** account, connected separately under **B2B connections**. See [Find prospects](/products/marketing/prospecting/).

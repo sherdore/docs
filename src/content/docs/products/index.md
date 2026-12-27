@@ -24,8 +24,7 @@ These products are open to customers we've invited, and aren't on public sale ye
 |---|---|---|
 | [Knowledge Base](/products/kb/) | A public help center and documentation site for your product | $9/month |
 | [SEO](/products/seo/) | Site audits, keyword research and a content plan | $9/month |
-| [Social](/products/social/) | Schedule and publish to Facebook, Instagram and X | $19/month |
-| [Outreach](/products/outreach/) | Email, SMS and WhatsApp campaigns | $19/month |
+| [Marketing](/products/marketing/) | Email, SMS and WhatsApp campaigns and social media posts | $19/month |
 | [Sites](/products/sites/) | Build and launch a website without code | $19/month |
 | [Compass](/products/compass/) | Competitor analysis for your website | $29/month |
 | [Proxies](/products/proxies/) | Rotating proxy pools through a REST API | $29/month |

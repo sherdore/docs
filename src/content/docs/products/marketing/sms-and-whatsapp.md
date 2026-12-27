@@ -5,7 +5,7 @@ sidebar:
   order: 5
 ---
 
-SMS and WhatsApp campaigns work like [email campaigns](/products/outreach/email-campaigns/), with their own sections: **SMS campaigns** and **WhatsApp campaigns**. Connect your Twilio and WhatsApp Business accounts first. See [Connect your sending accounts](/products/outreach/connections/).
+SMS and WhatsApp campaigns work like [email campaigns](/products/marketing/email-campaigns/), with their own sections: **SMS campaigns** and **WhatsApp campaigns**. Connect your Twilio and WhatsApp Business accounts first. See [Connect your sending accounts](/products/marketing/connections/).
 
 ## SMS delivery
 
@@ -29,8 +29,8 @@ SMS and WhatsApp campaigns work like [email campaigns](/products/outreach/email-
 
 ## Replies
 
-Replies to your SMS and WhatsApp messages arrive in the [inbox](/products/outreach/inbox/).
+Replies to your SMS and WhatsApp messages arrive in the [inbox](/products/marketing/inbox/).
 
 ## Consent
 
-Only message people who have agreed to hear from you. Contacts who have opted out aren't sent campaigns. See [Contacts, lists and consent](/products/outreach/contacts/).
+Only message people who have agreed to hear from you. Contacts who have opted out aren't sent campaigns. See [Contacts, lists and consent](/products/marketing/contacts/).

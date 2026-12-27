@@ -7,7 +7,7 @@ sidebar:
 
 ## Build a campaign
 
-Open **Campaigns** and create one. Choose the list to send to, write the message (or start from a [template](/products/outreach/contacts/#templates)) and review it.
+Open **Campaigns** and create one. Choose the list to send to, write the message (or start from a [template](/products/marketing/contacts/#templates)) and review it.
 
 ## Status
 
@@ -20,7 +20,7 @@ Open **Campaigns** and create one. Choose the list to send to, write the message
 
 ## Send now or schedule
 
-Choose **send** to start straight away, or **schedule** and pick a future date and time. You can **unschedule** a campaign to pull it back to a draft.
+Choose **send** to start straight away, or **schedule** and pick a future date and time. The time is in the time zone of the device you are using. You can **unschedule** a campaign to pull it back to a draft.
 
 ## A/B testing
 
@@ -28,7 +28,7 @@ Write two versions of a campaign, **A** and **B**, and compare how each performs
 
 ## Tracking
 
-For every recipient, Outreach records what happened:
+For every recipient, SherDore Marketing records what happened:
 
 | Result | Meaning |
 |---|---|

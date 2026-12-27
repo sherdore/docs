@@ -7,7 +7,7 @@ sidebar:
 
 ## Domain health
 
-Open **Deliverability** to check your sending domain's email setup. Enter your **DKIM selector** if you use one, and choose **check**. Outreach looks up your domain's records and shows what is missing or wrong, so your email reaches the inbox instead of spam.
+Open **Deliverability** to check your sending domain's email setup. Enter your **DKIM selector** if you use one, and choose **check**. SherDore Marketing looks up your domain's records and shows what is missing or wrong, so your email reaches the inbox instead of spam.
 
 ## Suppressions
 

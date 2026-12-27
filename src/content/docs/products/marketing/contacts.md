@@ -23,7 +23,7 @@ Every contact has a consent status, either **opted in** or **opted out**. A cont
 
 ## Suppressions
 
-Addresses that must never be sent to are kept on a suppression list. See [Deliverability and suppressions](/products/outreach/deliverability/).
+Addresses that must never be sent to are kept on a suppression list. See [Deliverability and suppressions](/products/marketing/deliverability/).
 
 ## Templates
 

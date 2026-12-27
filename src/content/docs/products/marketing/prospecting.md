@@ -22,6 +22,6 @@ Filter by any of:
 
 1. Run a search and pick the people you want.
 2. **Reveal** their contact details. This is when your provider counts the usage.
-3. **Import** them into a [list](/products/outreach/contacts/). Each needs a name, and can carry an email, phone, job title and company.
+3. **Import** them into a [list](/products/marketing/contacts/). Each needs a name, and can carry an email, phone, job title and company.
 
 Imported contacts then work like any others, so check consent and make sure you have a lawful basis to contact them before you send.

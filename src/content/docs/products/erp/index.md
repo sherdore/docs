@@ -15,6 +15,7 @@ Open it at [erp.sherdore.com](https://erp.sherdore.com), signed in with your She
 - [Customers, tags and custom fields](/products/erp/customers-and-custom-fields/), with import and export.
 - [Estimates and invoices](/products/erp/estimates-and-invoices/): send them by email, get them accepted online and take payments.
 - [Jobs, crew and calendar](/products/erp/jobs-and-calendar/): plan the work, see who is where and spot double-booking.
+- [Today, tasks and reminders](/products/erp/today-and-tasks/): what needs doing, by whom and when.
 - [Contracts and proposals](/products/erp/contracts/): write from templates and get them signed online.
 - [Forms](/products/erp/forms/): your own questions, by link or on your website.
 - [Email sequences](/products/erp/email-sequences/): automatic follow-up emails to leads.

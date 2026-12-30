@@ -27,6 +27,10 @@ There is also a list view with search.
 
 Choose **Convert to Customer** on a lead to create a customer from its name, email and phone. The lead is marked **Won** and linked to the new customer. A lead can only be converted once.
 
+## Follow up in time
+
+Give a lead a **follow-up date** and a person. It appears on that person's [Today page](/products/erp/today-and-tasks/) when the day comes.
+
 ## Automate follow-up
 
 You can **enroll** a lead in an [email sequence](/products/erp/email-sequences/) from the lead itself.

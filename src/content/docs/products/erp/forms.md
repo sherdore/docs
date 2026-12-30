@@ -2,7 +2,7 @@
 title: Forms
 description: Build a form, share it or put it on your website, and turn responses into leads.
 sidebar:
-  order: 7
+  order: 8
 ---
 
 A form is a public page where anyone can answer your questions, with no login needed. Use one for enquiries, bookings, orders or feedback.

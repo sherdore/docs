@@ -2,7 +2,7 @@
 title: Email sequences
 description: Send a timed series of follow-up emails automatically.
 sidebar:
-  order: 8
+  order: 9
 ---
 
 An email sequence is a series of steps that run on their own for each lead you enroll.

@@ -22,13 +22,17 @@ Your logo, email, phone, address, website, tax ID and **brand color**. They're u
 | **Default terms** | Printed on new estimates and invoices. |
 | **How to pay you** | Shown on every invoice that isn't paid yet. |
 
+## Time zone
+
+Used for the [morning summary](/products/erp/today-and-tasks/), customer reminders and the dates in contracts.
+
 ## Overdue reminders
 
 Remind customers by email about invoices past their due date, on the days you choose.
 
 ## Contracts
 
-Your time zone, and reminders for people who haven't signed yet. See [Contracts and proposals](/products/erp/contracts/).
+Reminders for people who haven't signed yet. See [Contracts and proposals](/products/erp/contracts/).
 
 ## Online payments
 

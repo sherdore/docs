@@ -2,7 +2,7 @@
 title: Team and roles
 description: Who can do what in ERP.
 sidebar:
-  order: 10
+  order: 11
 ---
 
 People join your organization through your SherDore account. See [Your team](/getting-started/team-and-organizations/). They appear on the **Team** page after they first open ERP.
@@ -17,6 +17,7 @@ People join your organization through your SherDore account. See [Your team](/ge
 | Change invoices, payments and saved items | ✓ | ✓ | ✓ | |
 | View invoices | ✓ | ✓ | ✓ | ✓ |
 | Jobs, crew and calendar | ✓ | ✓ | ✓ | ✓ |
+| Today and tasks | ✓ | ✓ | ✓ | ✓ |
 | Leads and customers | ✓ | ✓ | ✓ | ✓ |
 | Estimates, proposals and contracts | ✓ | ✓ | ✓ | ✓ |
 

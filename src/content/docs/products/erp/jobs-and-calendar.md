@@ -11,7 +11,7 @@ Jobs, the crew list and the calendar are part of ERP Core. A business that only 
 
 Under **Crew**, add everyone who can be put on a job. They don't need a login.
 
-If someone is on your [team](/products/erp/team-and-roles/), choose their name under **Login**. They then see their own jobs under **My Jobs**.
+If someone is on your [team](/products/erp/team-and-roles/), choose their name under **Login**. They then see their own jobs under **My Jobs** and on **Today**, and the bell tells them about new ones.
 
 When someone stops working for you, untick **Active** to keep their name on past jobs. Removing them takes their name off those jobs.
 
@@ -35,6 +35,8 @@ On an accepted estimate, choose **Convert to Job** to create the job from it.
 - **Move work:** drag it to another time or day. Completed and canceled work stays where it is.
 - **Work without a time:** it waits under **No time yet**. Drag it onto the calendar, or open it to choose a time.
 - **Double-booking:** a ⚠ mark shows when someone is booked twice at the same time.
+
+[Tasks and lead follow-ups](/products/erp/today-and-tasks/) are on the calendar too.
 
 On a phone, open the job to change its time.
 

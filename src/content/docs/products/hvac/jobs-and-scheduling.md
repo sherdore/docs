@@ -1,44 +1,28 @@
 ---
 title: Jobs and scheduling
-description: Create jobs, assign technicians and see the schedule.
+description: Plan HVAC jobs at a property and link them to the equipment.
 sidebar:
   order: 4
 ---
 
-## Create a job
+Jobs, the crew list, the calendar and **My Jobs** work the same for every business in ERP. See [Jobs, crew and calendar](/products/erp/jobs-and-calendar/) for how to plan jobs, move them and complete them on site.
 
-A job is one piece of work at a property. Give it a **title** and a **description**, and choose:
+The HVAC Suite adds the property and the equipment.
 
-- the **property** where the work happens
-- the **technician** doing it
-- the **equipment** it concerns (optional)
-- when it's **scheduled** (optional)
+## Create a job at a property
 
-You can also create a job from an accepted estimate, which carries over the customer, property and title. See [Estimates](/products/hvac/estimates/).
+Choose the **property** where the work happens. The job uses the property's address. You can also choose the **equipment** the job is for, from the units recorded there.
 
-## Job status
-
-A job moves through four statuses:
-
-| Status | Meaning |
-|---|---|
-| **New** | Created, not started. |
-| **In progress** | Work has started. |
-| **Completed** | Work is done. |
-| **Canceled** | The job won't go ahead. |
-
-## On site
-
-Technicians open **My Jobs** in the browser on their phone; there's no app to install. From a job they can add photos, collect the customer's signature on the screen and update the status.
-
-## Invoice from a job
-
-Once a job is **Completed**, create its invoice straight from the job. See [Invoices and payments](/products/hvac/invoices-and-payments/).
-
-## The calendar
-
-The jobs **calendar** shows the week or month, with one color per technician. Jobs with nobody assigned are gray. A job with no scheduled time doesn't appear until you give it one.
+A job created from an accepted estimate takes the customer, property and title from it. See [Estimates](/products/hvac/estimates/).
 
 ## Technicians
 
-Technicians are the people you assign jobs to. Add and edit them from **Technicians**.
+Technicians are on the **Crew** list, and a job can have more than one.
+
+## On site
+
+Under **My Jobs**, technicians also see the notes about the property, and the make, model and serial number of the equipment.
+
+## Invoice from a job
+
+Once a job is **Completed**, choose **Create Invoice**. See [Invoices and payments](/products/hvac/invoices-and-payments/).

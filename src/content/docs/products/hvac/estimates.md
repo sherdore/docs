@@ -17,7 +17,7 @@ Choose **Email to Customer**. The customer gets a private link, which opens with
 
 ## Turn it into a job
 
-On an **accepted** estimate, choose **Convert to Job**. The job takes the customer, the property and the title from the estimate, and is linked back to it. You then choose the technician and the time. See [Jobs and scheduling](/products/hvac/jobs-and-scheduling/).
+On an **accepted** estimate, choose **Convert to Job**. The job takes the customer, the property and the title from the estimate, and is linked back to it. You then choose the technicians and the time. See [Jobs and scheduling](/products/hvac/jobs-and-scheduling/).
 
 If the estimate has no property yet, you're asked to choose one first.
 

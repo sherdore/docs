@@ -2,7 +2,7 @@
 title: Contracts and proposals
 description: Write contracts from templates, get them signed online and keep the signed PDF.
 sidebar:
-  order: 5
+  order: 6
 ---
 
 ## Before your first contract

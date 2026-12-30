@@ -23,7 +23,10 @@ On an **accepted** estimate, choose **Book Appointment**, then pick the time and
 
 ## Calendar
 
-**Calendar** shows the week or month, with one color per provider. Appointments with nobody assigned are gray. You can show a single provider.
+**Calendar** shows a day, a week or a month, with one color per provider. Appointments with nobody assigned are gray. You can show a single provider.
+
+- **Move an appointment:** drag it to another time or day. Completed and canceled appointments stay where they are.
+- **Double-booking:** a ⚠ mark shows when a provider is booked twice at the same time. You also see a warning while booking, and can still save.
 
 ## Status
 

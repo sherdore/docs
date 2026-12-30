@@ -21,7 +21,7 @@ See [Settings](/products/hvac/settings-and-reminders/) for every option.
 
 ## 2. Add your team
 
-Invite people from your [SherDore account](/getting-started/team-and-organizations/). Once they have opened ERP, give each a role on the **Team** page. See [Team and roles](/products/hvac/team-and-roles/). Then add the people who go out on jobs as **technicians**, so you can assign work to them.
+Invite people from your [SherDore account](/getting-started/team-and-organizations/). Once they have opened ERP, give each a role on the **Team** page. See [Team and roles](/products/hvac/team-and-roles/). Then add the people who go out on jobs under **Crew**, so you can assign work to them.
 
 ## 3. Add a customer, property and equipment
 

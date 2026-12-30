@@ -2,7 +2,7 @@
 title: Reports
 description: The built-in reports, and how to email them on a schedule.
 sidebar:
-  order: 8
+  order: 9
 ---
 
 Open **Reports** and choose a date range. Reports are grouped by what they answer.

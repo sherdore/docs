@@ -14,7 +14,7 @@ Open it at [erp.sherdore.com](https://erp.sherdore.com), signed in with your She
 1. A **lead** comes in and is qualified. See [Leads](/products/hvac/leads/).
 2. You record the **customer**, their **property** and the **equipment** installed there. See [Customers, properties and equipment](/products/hvac/customers-properties-equipment/).
 3. You send an **estimate**. The customer opens it from a link, then accepts or declines it with their name as a signature. See [Estimates](/products/hvac/estimates/).
-4. An accepted estimate becomes a **job**, which you assign to a technician and put on the schedule. See [Jobs and scheduling](/products/hvac/jobs-and-scheduling/).
+4. An accepted estimate becomes a **job**, which you assign to one or more technicians and put on the schedule. See [Jobs and scheduling](/products/hvac/jobs-and-scheduling/).
 5. When the work is done, the job becomes an **invoice**. See [Invoices and payments](/products/hvac/invoices-and-payments/).
 6. For repeat customers, a **maintenance plan** keeps track of when the next visit is due. See [Maintenance plans](/products/hvac/maintenance-plans/).
 

@@ -41,6 +41,10 @@ The customer accepts or declines and types their name. An accepted estimate can'
 
 The **Board** shows your estimates by status.
 
+## Turn it into a job
+
+On an accepted estimate, choose **Convert to Job** to plan the work. See [Jobs, crew and calendar](/products/erp/jobs-and-calendar/).
+
 ## Create the invoice
 
 On an accepted estimate, choose **Create Invoice**. Items, discount, tax and terms are copied. You can also start an invoice from scratch under **Invoices**, and send it the same way as an estimate.
